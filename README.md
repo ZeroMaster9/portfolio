@@ -2,6 +2,8 @@
 
 My portfolio site: the work I have done in data, machine learning and cloud, plus my CV.
 
+Live at https://ahmedramie.vercel.app
+
 ## Pages
 
 - `index.html` - home: what I work on, and the way into the three project pages
