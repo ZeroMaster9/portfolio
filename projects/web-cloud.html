@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web and cloud projects &mdash; Ahmed Ramy</title>
+<meta name="description" content="Collection Manager: a static frontend, a Node and Express API on AWS Lambda, and PostgreSQL on Neon, built with a team.">
+<script>try{var s=localStorage.getItem('ar-theme');if(s!=='light'&&s!=='dark'){s=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.dataset.theme=s;}catch(e){document.documentElement.dataset.theme='light';}</script>
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body data-footer="b">
+
+<div class="top">
+  <div class="wrap">
+    <a class="mark" href="../index.html">
+      <b>Ahmed Ramy</b>
+      <span class="mono">Al Rehab, New Cairo</span>
+    </a>
+    <div class="topright">
+      <nav class="mono">
+        <a href="../index.html">Home</a>
+        <a href="../projects/ml-ai.html">ML &amp; AI</a>
+        <a href="../projects/data.html">Data</a>
+        <a href="../projects/web-cloud.html" class="on" aria-current="page">Web &amp; Cloud</a>
+        <a href="../cv.html">CV</a>
+        <a href="../links.html">Links</a>
+      </nav>
+      <div class="switch" role="group" aria-label="Colour theme">
+        <button type="button" data-theme-btn="light" aria-pressed="false" title="Light mode" aria-label="Light mode"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="2.9" fill="currentColor"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/></svg></button>
+        <button type="button" data-theme-btn="dark" aria-pressed="false" title="Dark mode" aria-label="Dark mode"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.9 8.6A5.9 5.9 0 1 1 7.4 2.1 4.7 4.7 0 0 0 13.9 8.6z" fill="currentColor"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="wrap">
+
+  <section class="pagehead">
+    <div class="kicker mono">Projects &middot; Web and cloud</div>
+    <h1>Shipping the part that people actually touch.</h1>
+    <p>One project, built with a team: a collector's catalogue and wishlist, running as three services on AWS with a Postgres database.</p>
+  </section>
+
+  <article class="case">
+    <div class="text">
+      <div class="tagline mono"><span>Case 05</span><span class="kind">Cloud &middot; group project</span></div>
+      <h3>Collection Manager</h3>
+      <dl>
+        <div class="block"><dt>Problem</dt><dd>Collectors keep items, photos, wishlists and value estimates in separate spreadsheets, so the total worth of a collection is hard to explain.</dd></div>
+        <div class="block"><dt>What I built</dt><dd>With a team: a static frontend, a Node and Express REST API split across three Lambda functions behind one API Gateway, PostgreSQL on Neon, and Cloudflare Turnstile on sign-in.</dd></div>
+        <div class="block"><dt>Result</dt><dd>A deployed three-service app with authentication, a catalogue, a prioritised wishlist and dated value estimates.</dd></div>
+      </dl>
+      <div class="links mono">
+        <a href="https://collection-manager-web.vercel.app" target="_blank" rel="noopener">Live app &nearr;</a>
+        <a href="https://github.com/ZeroMaster9/cloud_collection-manager" target="_blank" rel="noopener">Code &nearr;</a>
+      </div>
+    </div>
+    <figure class="figure">
+      <img src="../assets/collection.png" alt="Collection Manager app">
+      <figcaption><span>Live app</span><span>Vercel &middot; Neon</span></figcaption>
+    </figure>
+  </article>
+
+  <div class="bandhead">
+    <h2>How it fits together</h2>
+    <div class="line"></div>
+    <span class="n mono">Architecture</span>
+  </div>
+
+  <dl class="stack">
+    <div class="stackitem"><dt class="mono">Frontend</dt><dd>A static site, no framework, calling the API directly.</dd></div>
+    <div class="stackitem"><dt class="mono">API</dt><dd>REST endpoints in Node and Express.</dd></div>
+    <div class="stackitem"><dt class="mono">Compute</dt><dd>One AWS Lambda function per service.</dd></div>
+    <div class="stackitem"><dt class="mono">Gateway</dt><dd>A single API Gateway in front of the three functions.</dd></div>
+    <div class="stackitem"><dt class="mono">Database</dt><dd>PostgreSQL on Neon.</dd></div>
+    <div class="stackitem"><dt class="mono">Sign-in</dt><dd>Cloudflare Turnstile on the auth flow.</dd></div>
+  </dl>
+
+  <div class="others mono">
+    <span>Other pages</span>
+    <a href="../projects/ml-ai.html">Machine learning &amp; AI</a>
+    <a href="../projects/data.html">Data and scraping</a>
+    <a href="../cv.html">CV</a>
+    <a href="../links.html">Links</a>
+  </div>
+
+</div>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="inner">
+      <div>
+        <div class="kicker mono">Contact</div>
+        <h2>I work as a data analyst while <em>finishing my computer science degree.</em></h2>
+        <p>I'm open to freelance work. Every project on this site is public, including the rough edges, so you can see how it was made before we talk.</p>
+      </div>
+      <div class="clinks mono">
+        <a class="clink" href="mailto:ahmedramy902@outlook.com"><span>Email</span><span class="print-only">&nbsp;ahmedramy902@outlook.com</span><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.2 8.8 8.8 3.2M8.8 3.2H4.6M8.8 3.2v4.2" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="clink" href="https://wa.me/201288815019" target="_blank" rel="noopener"><span>+20 128 881 5019</span><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.2 8.8 8.8 3.2M8.8 3.2H4.6M8.8 3.2v4.2" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="clink" href="https://www.linkedin.com/in/ahmed-maher-3433b0236/" target="_blank" rel="noopener"><span>LinkedIn</span><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.2 8.8 8.8 3.2M8.8 3.2H4.6M8.8 3.2v4.2" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="clink" href="https://github.com/ZeroMaster9" target="_blank" rel="noopener"><span>GitHub</span><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.2 8.8 8.8 3.2M8.8 3.2H4.6M8.8 3.2v4.2" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <span class="clink loc"><span>Al Rehab, New Cairo</span></span>
+      </div>
+    </div>
+    <div class="bottom mono">
+      <span>Ahmed Ramie Maher Mahmoud &mdash; Ahmed Ramy</span>
+      <span>Cairo, Egypt</span>
+    </div>
+  </div>
+</section>
+
+<script src="../assets/theme.js"></script>
+</body>
+</html>

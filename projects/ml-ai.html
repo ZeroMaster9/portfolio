@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machine learning and AI projects &mdash; Ahmed Ramy</title>
+<meta name="description" content="Three deployed machine learning projects: hotel cancellation prediction, face detection and verification, and fake news detection.">
+<script>try{var s=localStorage.getItem('ar-theme');if(s!=='light'&&s!=='dark'){s=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.dataset.theme=s;}catch(e){document.documentElement.dataset.theme='light';}</script>
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body data-footer="b">
+
+<div class="top">
+  <div class="wrap">
+    <a class="mark" href="../index.html">
+      <b>Ahmed Ramy</b>
+      <span class="mono">Al Rehab, New Cairo</span>
+    </a>
+    <div class="topright">
+      <nav class="mono">
+        <a href="../index.html">Home</a>
+        <a href="../projects/ml-ai.html" class="on" aria-current="page">ML &amp; AI</a>
+        <a href="../projects/data.html">Data</a>
+        <a href="../projects/web-cloud.html">Web &amp; Cloud</a>
+        <a href="../cv.html">CV</a>
+        <a href="../links.html">Links</a>
+      </nav>
+      <div class="switch" role="group" aria-label="Colour theme">
+        <button type="button" data-theme-btn="light" aria-pressed="false" title="Light mode" aria-label="Light mode"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="2.9" fill="currentColor"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/></svg></button>
+        <button type="button" data-theme-btn="dark" aria-pressed="false" title="Dark mode" aria-label="Dark mode"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.9 8.6A5.9 5.9 0 1 1 7.4 2.1 4.7 4.7 0 0 0 13.9 8.6z" fill="currentColor"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="wrap">
+
+  <section class="pagehead">
+    <div class="kicker mono">Projects &middot; Machine learning and AI</div>
+    <h1>Three models, three deployed apps.</h1>
+    <p>A cancellation classifier, a face pipeline and a text classifier. Each one is live, and each one says on screen what it does not do.</p>
+  </section>
+
+  <article class="case flip">
+    <div class="text">
+      <div class="tagline mono"><span>Case 02</span><span class="kind">Machine learning</span></div>
+      <h3>Epsilon AI final project</h3>
+      <dl>
+        <div class="block"><dt>Problem</dt><dd>Hotels lose money to cancellations that show up on arrival day. A booking team needs to see which reservations are at risk while there is still time to act.</dd></div>
+        <div class="block"><dt>What I built</dt><dd>A Streamlit app around a trained classification model, with the decision threshold exposed as a slider so the cost of false alarms is visible.</dd></div>
+        <div class="block"><dt>Result</dt><dd>A deployed app where you fill in a booking and watch the predicted risk change as you move the threshold.</dd></div>
+      </dl>
+      <div class="links mono">
+        <a href="https://epsilonai-5nm2undfgkmraqxk9vrous.streamlit.app/" target="_blank" rel="noopener">Live app &nearr;</a>
+      </div>
+    </div>
+    <figure class="figure">
+      <img src="../assets/epsilon.png" alt="Hotel booking cancellation app">
+      <figcaption><span>Live app</span><span>Streamlit</span></figcaption>
+    </figure>
+  </article>
+
+  <article class="case">
+    <div class="text">
+      <div class="tagline mono"><span>Case 03</span><span class="kind">Computer vision</span></div>
+      <h3>Face detection and verification</h3>
+      <dl>
+        <div class="block"><dt>Problem</dt><dd>Card and paper attendance is slow. The question was whether a face pipeline could enrol people and match them live, without pretending to be a production system.</dd></div>
+        <div class="block"><dt>What I built</dt><dd>YuNet for detection, SFace for embeddings, a match logged with a timestamp, and unknown faces reported as unknown rather than forced to a name.</dd></div>
+        <div class="block"><dt>Result</dt><dd>A working demo that keeps the roster in the browser session only, with a plain note on what it does not store.</dd></div>
+      </dl>
+      <div class="links mono">
+        <a href="https://facedetectionandverification-4uidejer9ymba5jqvkszhr.streamlit.app/" target="_blank" rel="noopener">Live app &nearr;</a>
+      </div>
+    </div>
+    <figure class="figure">
+      <img src="../assets/face.png" alt="Face attendance demo">
+      <figcaption><span>Live app</span><span>Streamlit</span></figcaption>
+    </figure>
+  </article>
+
+  <article class="case flip">
+    <div class="text">
+      <div class="tagline mono"><span>Case 04</span><span class="kind">Text classification</span></div>
+      <h3>Fake news detection</h3>
+      <dl>
+        <div class="block"><dt>Problem</dt><dd>A classifier that scores news is easy to oversell. The real question was whether a text model can be presented honestly, as a hint about writing style rather than a fact check.</dd></div>
+        <div class="block"><dt>What I built</dt><dd>A classifier trained on the ISOT fake news dataset, wrapped in a Streamlit form with an example picker and a panel on what the model is and is not.</dd></div>
+        <div class="block"><dt>Result</dt><dd>A deployed app that scores any pasted article and states its own limits on the same screen.</dd></div>
+      </dl>
+      <div class="links mono">
+        <a href="https://fake-news-detection-najplrxhmvfmttbvcpunzo.streamlit.app/" target="_blank" rel="noopener">Live app &nearr;</a>
+      </div>
+    </div>
+    <figure class="figure">
+      <img src="../assets/news.png" alt="Fake news detection app">
+      <figcaption><span>Live app</span><span>Streamlit</span></figcaption>
+    </figure>
+  </article>
+
+  <div class="others mono">
+    <span>Other pages</span>
+    <a href="../projects/data.html">Data and scraping</a>
+    <a href="../projects/web-cloud.html">Web and cloud</a>
+    <a href="../cv.html">CV</a>
+    <a href="../links.html">Links</a>
+  </div>
+
+</div>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="inner">
+      <div>
+        <div class="kicker mono">Contact</div>
+        <h2>I work as a data analyst while <em>finishing my computer science degree.</em></h2>
+        <p>I'm open to freelance work. Every project on this site is public, including the rough edges, so you can see how it was made before we talk.</p>
+      </div>
+      <div class="clinks mono">
+        <a class="clink" href="mailto:ahmedramy902@outlook.com"><span>Email</span><span class="print-only">&nbsp;ahmedramy902@outlook.com</span><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.2 8.8 8.8 3.2M8.8 3.2H4.6M8.8 3.2v4.2" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="clink" href="https://wa.me/201288815019" target="_blank" rel="noopener"><span>+20 128 881 5019</span><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.2 8.8 8.8 3.2M8.8 3.2H4.6M8.8 3.2v4.2" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="clink" href="https://www.linkedin.com/in/ahmed-maher-3433b0236/" target="_blank" rel="noopener"><span>LinkedIn</span><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.2 8.8 8.8 3.2M8.8 3.2H4.6M8.8 3.2v4.2" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="clink" href="https://github.com/ZeroMaster9" target="_blank" rel="noopener"><span>GitHub</span><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.2 8.8 8.8 3.2M8.8 3.2H4.6M8.8 3.2v4.2" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <span class="clink loc"><span>Al Rehab, New Cairo</span></span>
+      </div>
+    </div>
+    <div class="bottom mono">
+      <span>Ahmed Ramie Maher Mahmoud &mdash; Ahmed Ramy</span>
+      <span>Cairo, Egypt</span>
+    </div>
+  </div>
+</section>
+
+<script src="../assets/theme.js"></script>
+</body>
+</html>
