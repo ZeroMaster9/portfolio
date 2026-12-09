@@ -38,7 +38,7 @@
   <section class="pagehead">
     <div class="kicker mono">Projects &middot; Web and cloud</div>
     <h1>Shipping the part that people actually touch.</h1>
-    <p>Two projects: a collector's catalogue and wishlist running as three services on AWS with a Postgres database, and a dealership site for the whole MG range in plain HTML, CSS and JavaScript.</p>
+    <p>Three projects: a collector's catalogue and wishlist running as three services on AWS with a Postgres database, a dealership site for the whole MG range in plain HTML, CSS and JavaScript, and a CSV cleaner that runs entirely in the browser.</p>
   </section>
 
   <article class="case">
@@ -94,6 +94,26 @@
     <figure class="figure">
       <img src="../assets/mg-motors.png" alt="Zero Motors dealership concept home page">
       <figcaption><span>Live site</span><span>GitHub Pages</span></figcaption>
+    </figure>
+  </article>
+
+  <article class="case flip">
+    <div class="text">
+      <div class="tagline mono"><span>Case 07</span><span class="kind">Web &middot; browser tool</span></div>
+      <h3>CSV Cleaner: a messy file cleaned in the browser</h3>
+      <dl>
+        <div class="block"><dt>Problem</dt><dd>An order export arrives with padded cells, dates in four formats, prices written as <code>EGP 1,299.00</code>, duplicate rows and a column nobody needs, and the person who sent it cannot say what is wrong with it.</dd></div>
+        <div class="block"><dt>What I built</dt><dd>A single page in JavaScript and Vite where the file never leaves the tab. It reads the delimiter, the header row and the encoding, then cleans in counted steps: spaces, placeholders, dates, numbers, duplicate rows, casing, short forms and empty cells. On top of that it splits or merges columns, sorts, filters, and combines a second file by stacking its rows or joining on a column both files share. Every change waits for Apply and is counted per column.</dd></div>
+        <div class="block"><dt>Result</dt><dd>On the bundled sample it reads 414 rows and 11 columns, drops 14 exact duplicates, and lists what each column is missing instead of filling it. A value it cannot settle, an impossible date or text in a number column, is flagged and left alone. The cleaned file and a written summary of every change download from the page.</dd></div>
+      </dl>
+      <div class="links mono">
+        <a href="https://csv-cleaner-ochre-five.vercel.app" target="_blank" rel="noopener">Live app &nearr;</a>
+        <a href="https://github.com/ZeroMaster9/csv-cleaner" target="_blank" rel="noopener">Code &nearr;</a>
+      </div>
+    </div>
+    <figure class="figure">
+      <img src="../assets/csv-cleaner.png" alt="CSV Cleaner with the sample file loaded">
+      <figcaption><span>Live app</span><span>Vercel</span></figcaption>
     </figure>
   </article>
 

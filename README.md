@@ -10,7 +10,7 @@ Live at https://ahmedramie.vercel.app
 - `cv.html` - CV: profile, education, experience, selected projects, courses and certificates
 - `projects/ml-ai.html` - machine learning and AI case studies
 - `projects/data.html` - the Egyptian used-car market case study
-- `projects/web-cloud.html` - the cloud catalogue case study
+- `projects/web-cloud.html` - the cloud catalogue, the dealership site and the CSV cleaner
 - `links.html` - GitHub, LinkedIn, email and WhatsApp in one place
 
 ## Built with
