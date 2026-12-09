@@ -199,13 +199,29 @@ html[data-theme="dark"] a.clink:hover span,html[data-theme="dark"] a.clink:hover
   .intro,.cv-grid,.cols,.feat,.findings,.stack,.contact .inner{grid-template-columns:1fr}
   .spoken dd{grid-column:1 / -1}
   .case,.case.flip{grid-template-columns:1fr;gap:34px}
-  .case.flip .figure{order:0}
-  .case.flip .shots{order:0}
-  .case.flip .text{order:1}
+  /* one column: the case number, title and text come first, then the pictures */
+  .case.flip .figure,.case.flip .shots,.case.flip .text{order:0}
   h1{font-size:34px}
   .pagehead h1{font-size:31px}
   .contact h2{font-size:34px}
   .others{flex-wrap:wrap;gap:14px}
+}
+
+/* phone: text first, pictures wider, no crowded captions */
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  .top nav{flex-wrap:wrap;row-gap:8px}
+  .pagehead{padding:46px 0 30px}
+  .case,.case.flip{padding:38px 0 42px;gap:26px}
+  .case h3{font-size:26px;margin:12px 0 20px;max-width:none}
+  .block{grid-template-columns:86px 1fr;gap:14px;padding:13px 0}
+  .figure{padding:8px}
+  .figure figcaption{margin-top:12px;padding-top:10px;border-top:1px solid var(--rule-2);font-size:9.5px}
+  .shots{gap:18px}
+  .links{margin-top:20px;flex-wrap:wrap;gap:10px 22px}
+  .links a{white-space:nowrap}
+  .bandhead{padding:26px 0 4px}
+  .stack{gap:22px 30px;padding-bottom:40px}
 }
 
 /* home: project links */
