@@ -100,6 +100,8 @@ h1 em{font-style:italic}
 .case.flip{grid-template-columns:512px 1fr}
 .case.flip .figure{order:1}
 .case.flip .text{order:2}
+.shots{display:grid;gap:26px}
+.case.flip .shots{order:1}
 .case.first{border-top:none;padding-top:34px}
 .tagline{display:flex;align-items:baseline;gap:14px;font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent)}
 .tagline .kind{color:var(--muted);letter-spacing:.13em}
@@ -198,6 +200,7 @@ html[data-theme="dark"] a.clink:hover span,html[data-theme="dark"] a.clink:hover
   .spoken dd{grid-column:1 / -1}
   .case,.case.flip{grid-template-columns:1fr;gap:34px}
   .case.flip .figure{order:0}
+  .case.flip .shots{order:0}
   .case.flip .text{order:1}
   h1{font-size:34px}
   .pagehead h1{font-size:31px}

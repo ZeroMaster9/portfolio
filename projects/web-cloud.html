@@ -102,19 +102,33 @@
       <div class="tagline mono"><span>Case 07</span><span class="kind">Web &middot; browser tool</span></div>
       <h3>CSV Cleaner: a messy file cleaned in the browser</h3>
       <dl>
-        <div class="block"><dt>Problem</dt><dd>An order export arrives with padded cells, dates in four formats, prices written as <code>EGP 1,299.00</code>, duplicate rows and a column nobody needs, and the person who sent it cannot say what is wrong with it.</dd></div>
-        <div class="block"><dt>What I built</dt><dd>A single page in JavaScript and Vite where the file never leaves the tab. It reads the delimiter, the header row and the encoding, then cleans in counted steps: spaces, placeholders, dates, numbers, duplicate rows, casing, short forms and empty cells. On top of that it splits or merges columns, sorts, filters, and combines a second file by stacking its rows or joining on a column both files share. Every change waits for Apply and is counted per column.</dd></div>
-        <div class="block"><dt>Result</dt><dd>On the bundled sample it reads 414 rows and 11 columns, drops 14 exact duplicates, and lists what each column is missing instead of filling it. A value it cannot settle, an impossible date or text in a number column, is flagged and left alone. The cleaned file and a written summary of every change download from the page.</dd></div>
+        <div class="block"><dt>Problem</dt><dd>An order export arrives with padded cells, dates in four formats, prices written as <code>EGP 1,299.00</code>, duplicate rows, two values crowded into one column and empty cells nobody counted, and the person who sent it cannot say what is wrong with it.</dd></div>
+        <div class="block"><dt>What I built</dt><dd>A single page in React and Vite where the file never leaves the tab: no upload, no server, no account. It takes a CSV by drag and drop, file picker or paste, shows the file being read and cleaned before any results appear, works out the delimiter, the header row and the byte order mark, and reads quoted fields, commas and line breaks inside a cell. It cleans in steps it counts per column: spaces and hidden characters, placeholders such as N/A or null, dates written as <code>YYYY-MM-DD</code>, numbers stripped of currency symbols and thousands separators with every decimal place kept, duplicate rows or repeats of one column, casing written the way the file mostly writes it, a short form mapped onto the one category it can mean, and empty cells kept, filled or dropped column by column. Then it splits a column on a separator, joins two columns into one, sorts any column as numbers or as letters either way round, filters rows on a condition such as contains, is empty, is more than or is before, and combines a second CSV by stacking its rows by column name or joining it on a shared column, cleaned the same way first and with the first row of a repeated key kept. Every choice waits for Apply.</dd></div>
+        <div class="block"><dt>Result</dt><dd>Three things come back from one file: the cleaned CSV, a written summary of every change that can be copied or downloaded, and a profile of the data. The quality report counts rows in and out, duplicates removed, missing cells per column and type changes, with an example of each; the profile gives types, distributions, common values, missing patterns and outliers, then ranks the issues worst first; the preview shows the rows with the changed cells highlighted. A second download carries the split, joined or combined columns. Anything it cannot settle, an impossible date, text in a number column, a short form that could mean two things, is flagged and left exactly as it was, and a Report a problem button opens a form for a file that breaks the tool.</dd></div>
       </dl>
       <div class="links mono">
         <a href="https://csv-cleaner-ochre-five.vercel.app" target="_blank" rel="noopener">Live app &nearr;</a>
         <a href="https://github.com/ZeroMaster9/csv-cleaner" target="_blank" rel="noopener">Code &nearr;</a>
       </div>
     </div>
-    <figure class="figure">
-      <img src="../assets/csv-cleaner.png" alt="CSV Cleaner with the sample file loaded">
-      <figcaption><span>Live app</span><span>Vercel</span></figcaption>
-    </figure>
+    <div class="shots">
+      <figure class="figure">
+        <img src="../assets/csv-cleaner.png" alt="CSV Cleaner with the sample file loaded">
+        <figcaption><span>Live app</span><span>Vercel</span></figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="../assets/csv-cleaner-report.png" alt="Quality report: the file read, what was fixed, and the columns">
+        <figcaption><span>Quality report</span><span>Every change counted</span></figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="../assets/csv-cleaner-profile.png" alt="Profile tab: the issues ranked worst first">
+        <figcaption><span>Data profile</span><span>Issues worst first</span></figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="../assets/csv-cleaner-preview.png" alt="Preview tab: cleaned rows with the changed cells highlighted">
+        <figcaption><span>Cleaned file</span><span>Changed cells marked</span></figcaption>
+      </figure>
+    </div>
   </article>
 
   <div class="others mono">
